@@ -1,8 +1,7 @@
-# 🚗 Module Véhicules
 
 Ce module permet d'ajouter, modifier et suivre tous les véhicules du parc.
 
-## 📋 Liste des véhicules
+## Liste des véhicules
 
 La page principale affiche un tableau avec :
 
