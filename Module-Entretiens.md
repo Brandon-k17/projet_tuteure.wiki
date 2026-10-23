@@ -1,6 +1,4 @@
-# Module Entretiens
 
-> **Page en cours de rédaction.** Les informations ci-dessous proviennent du guide [[Prise en main](https://claude.ai/chat/Prise-en-main)](Prise-en-main) et des tableaux de bord. Les écrans de liste et de fiche restent à documenter.
 
 ## Planifier un entretien
 
