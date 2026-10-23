@@ -1,24 +1,47 @@
+# Démarrage rapide
 
-Ce guide explique comment installer et configurer l'application de gestion de parc automobile
-sur un serveur.
+## Prérequis
 
-##  Prérequis
+- Python 3 (version à préciser selon `backend/driveparc/requirements.txt`) **(à vérifier)**
+- Node.js et npm
+- Git
 
-Avant de commencer, assure-toi d'avoir :
+Aucun serveur de base de données externe n'est nécessaire : le projet utilise SQLite par défaut.
 
-| Élément | Version minimale |
-|---|---|
-| Serveur | Linux (Ubuntu 20.04+) ou Windows Server |
-| PHP | 8.1+ *(ou Node.js 18+ selon la stack)* |
-| Base de données | MySQL 8.0+ / PostgreSQL 14+ |
-| Serveur web | Apache ou Nginx |
-| Composer | 2.x |
-| Git | 2.x |
+## Backend (Windows, PowerShell)
 
- **Espace disque recommandé** : 2 Go minimum (hors sauvegardes).
+```powershell
+cd backend\driveparc
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
 
-##  1. Récupérer le code
+L'API répond alors sur `http://localhost:8000/`. Les routes sont préfixées par `/api/v1/`.
 
-```bash
-git clone https://github.com/TON-USER/TON-REPO.git
-cd TON-REPO
+## Frontend
+
+Dans un second terminal :
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+## Données de démonstration
+
+Des commandes d'initialisation existent (`init_driveparc`, `init_vehicles`) et des données de test sont dans `database/seeds.py`. Elles contiennent des identifiants de démonstration : ne les utilisez pas en production et ne les recopiez pas dans la documentation publique.
+
+## Documentation de l'API
+
+- Swagger : `/api/docs/`
+- ReDoc : `/api/redoc/`
+
+## Autres systèmes
+
+- macOS et Linux : les commandes d'activation du venv diffèrent (`source .venv/bin/activate`). **(à tester)**
+- Le fichier `.env.example` liste les variables d'environnement disponibles. Copiez-le en `.env` si nécessaire.
