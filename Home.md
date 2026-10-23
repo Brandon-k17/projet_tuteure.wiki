@@ -16,6 +16,7 @@ DrivePARC est une application de gestion de parc automobile développée pour l'
 - Personnel de l'IUC qui réserve et utilise des véhicules
 - Conducteurs
 - Techniciens de maintenance
+
 Le détail des droits de chaque rôle est dans [Rôles et permissions](Roles-et-permissions).
  
 **Développeurs et techniciens de maintenance**
