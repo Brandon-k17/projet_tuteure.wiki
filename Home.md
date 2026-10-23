@@ -12,6 +12,7 @@ DrivePARC est une application de gestion de parc automobile développée pour l'
 
 - Administrateurs et gestionnaires du parc
 - Conducteurs
+- Techniciens
 - Lecteurs (consultation seule)
 
 Le détail des droits de chaque profil est dans [[Rôles et permissions](https://claude.ai/chat/Roles-et-permissions)](Roles-et-permissions).
