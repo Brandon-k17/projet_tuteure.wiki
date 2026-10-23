@@ -8,14 +8,20 @@ DrivePARC est une application de gestion de parc automobile développée pour l'
 - **Frontend** : application React avec Vite.
 - **Base de données** : SQLite par défaut pour le développement local.
 
-## Public visé
-
+## À qui s'adresse cette documentation
+ 
+**Utilisateurs de l'application**
+ 
 - Administrateurs et gestionnaires du parc
+- Personnel de l'IUC qui réserve et utilise des véhicules
 - Conducteurs
-- Techniciens
-- Lecteurs (consultation seule)
+- Techniciens de maintenance
+Le détail des droits de chaque rôle est dans [Rôles et permissions](Roles-et-permissions).
+ 
+**Développeurs et techniciens de maintenance**
+ 
+Si vous installez, faites évoluer ou maintenez l'application, commencez par [Installation](Installation) puis [Architecture](Architecture).
 
-Le détail des droits de chaque profil est dans [[Rôles et permissions](https://claude.ai/chat/Roles-et-permissions)](Roles-et-permissions).
 
 ## Par où commencer
 
