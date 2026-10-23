@@ -10,7 +10,7 @@ Ce module permet de saisir les pleins de carburant et de suivre la consommation 
 | Véhicule | Immatriculation |
 | Conducteur | Conducteur au moment du plein |
 | Litres | Quantité de carburant |
-| Prix total | Montant en € |
+| Prix total | Montant en Fcfa |
 | Kilométrage | Km au compteur |
 | Consommation | Calculée automatiquement (L/100 km) |
 
