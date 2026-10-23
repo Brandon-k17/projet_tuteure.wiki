@@ -18,7 +18,7 @@ Le détail des droits de chaque profil est dans [[Rôles et permissions](https:/
 
 ## Par où commencer
 
-- Première installation : [[Installation](https://claude.ai/chat/Installation)](Installation)
-- Premiers pas dans l'application : [[Prise en main](https://claude.ai/chat/Prise-en-main)](Prise-en-main)
-- Organisation technique : [[Architecture](https://claude.ai/chat/Architecture)](Architecture)
-- Questions fréquentes : [[FAQ](https://claude.ai/chat/FAQ)](FAQ) et [[Dépannage](https://claude.ai/chat/Depannage)](Depannage)
+- Première installation : [Installation](Installation)
+- Premiers pas dans l'application : [Prise en main](Prise-en-main)
+- Organisation technique : [Architecture](Architecture)
+- Questions fréquentes : [FAQ](FAQ) et [Dépannage](Depannage)
