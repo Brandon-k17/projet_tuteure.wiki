@@ -34,7 +34,7 @@ npm run dev
 
 ## Données de démonstration
 
-Des commandes d'initialisation existent (`init_driveparc`, `init_vehicles`) et des données de test sont dans `database/seeds.py`. Elles contiennent des identifiants de démonstration : ne les utilisez pas en production et ne les recopiez pas dans la documentation publique.
+Des commandes d'initialisation existent (`init_driveparc`, `init_vehicles`) et des données de test sont dans `database/seeds.py`. Elles contiennent des identifiants de démonstration.
 
 ## Documentation de l'API
 
