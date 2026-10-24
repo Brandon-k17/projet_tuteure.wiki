@@ -10,7 +10,7 @@
 -[Carburant](Module-Carburant)
 -[Rapports](Module-Rapport)
 
-**Techinque**
+**Technique**
 -[Architecture](Architecture)
 -[Roles et permissions](Roles-et-permissions)
 
